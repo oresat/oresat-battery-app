@@ -215,12 +215,16 @@
 	};
 };
 
-&adc1 {
+&adc1_common {
 	//pinctrl-0 = <&adc_in6_pa6>; /* currently routed to pa8, which is not ADC-capable */
 	//pinctrl-names = "default";
 	st,adc-clock-source = "SYNC";
 	st,adc-prescaler = <2>;
-	status = "okay"; /* disable for now */
+	status = "okay";
+};
+
+&adc1 {
+		status = "okay";
 };
 
 &die_temp {
