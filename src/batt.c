@@ -8,8 +8,8 @@
 #include <zephyr/drivers/gpio.h>
 #include <canopennode.h>
 #include <CO_OD.h>
-#include <version.h>
-#include <app_version.h>
+#include <zephyr/version.h>
+#include <zephyr/app_version.h>
 #include <oresat.h>
 #include <board_sensors.h>
 
